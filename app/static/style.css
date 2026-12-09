@@ -1,0 +1,294 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #17211d;
+  background: #f3f6f4;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: min(940px, calc(100% - 36px));
+  margin: 52px auto;
+}
+
+.page-header,
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.page-header {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #28775b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  margin-bottom: 6px;
+  font-size: 1.2rem;
+}
+
+.subtitle,
+.section-heading p {
+  margin-bottom: 0;
+  color: #64716b;
+}
+
+.status {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #e7ece9;
+  color: #53615a;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.status.connected {
+  background: #e1f3e8;
+  color: #216442;
+}
+
+.status.disconnected {
+  background: #ffebe8;
+  color: #9c3225;
+}
+
+.panel,
+.history-card {
+  border: 1px solid #e1e8e3;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgb(22 45 32 / 5%);
+}
+
+.recorder-panel {
+  padding: 24px;
+}
+
+.record-actions,
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.primary-button {
+  background: #28775b;
+  color: #fff;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #1d6248;
+}
+
+.secondary-button {
+  border: 1px solid #d5dfd8;
+  background: #fff;
+  color: #263b30;
+}
+
+.play-button {
+  border: 1px solid #d5dfd8;
+  background: #edf5f0;
+  color: #216442;
+}
+
+.play-button.is-speaking {
+  border-color: #efc7c1;
+  background: #fff0ed;
+  color: #a63b2e;
+}
+
+.delete-button {
+  background: #fff0ed;
+  color: #a63b2e;
+}
+
+.recording-status {
+  min-height: 20px;
+  margin: 22px 0 12px;
+  color: #28775b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.audio-indicator {
+  display: grid;
+  grid-template-columns: auto minmax(100px, 180px) 1fr;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #64716b;
+  font-size: 0.82rem;
+}
+
+.audio-indicator label {
+  font-weight: 600;
+}
+
+.audio-indicator progress {
+  width: 100%;
+  height: 10px;
+  accent-color: #28775b;
+}
+
+.transcript {
+  min-height: 130px;
+  padding: 18px;
+  border: 1px solid #e7ece8;
+  border-radius: 10px;
+  background: #f8faf8;
+  color: #27352d;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.history-section {
+  margin-top: 38px;
+}
+
+.history-heading {
+  margin-bottom: 16px;
+}
+
+.history-controls {
+  display: flex;
+  width: min(100%, 440px);
+  gap: 10px;
+}
+
+.history-search {
+  min-width: 0;
+  flex: 1;
+  padding: 9px 12px;
+  border: 1px solid #d5dfd8;
+  border-radius: 9px;
+  color: #17211d;
+}
+
+.history-list {
+  display: grid;
+  gap: 14px;
+  color: #64716b;
+}
+
+.history-card {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  color: #17211d;
+}
+
+.history-meta {
+  margin: 0;
+  color: #758179;
+  font-size: 0.82rem;
+}
+
+.edit-title,
+.edit-text {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dfe7e1;
+  border-radius: 8px;
+  color: #17211d;
+}
+
+.edit-title {
+  font-weight: 650;
+}
+
+.edit-text {
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.card-actions {
+  flex-wrap: wrap;
+}
+
+.card-message {
+  color: #28775b;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .container {
+    margin: 28px auto;
+  }
+
+  .page-header,
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .recorder-panel {
+    padding: 18px;
+  }
+
+  .record-actions {
+    width: 100%;
+  }
+
+  .record-actions button {
+    flex: 1;
+  }
+
+  .audio-indicator {
+    grid-template-columns: auto 1fr;
+  }
+
+  .audio-indicator span {
+    grid-column: 1 / -1;
+  }
+}
